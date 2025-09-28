@@ -1,0 +1,207 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins" , sans-serif;
+}
+
+body{
+    display: flex;
+    background: url('../img/img.jpg');
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+.back{
+    width: 420px;
+    background: transparent;
+    color: aliceblue;
+    box-shadow: 0 0 12px gray;
+    border-radius: 10px;
+    padding: 30px 40px;
+    backdrop-filter: blur(10px);
+}
+
+.back h1{
+    font-size: 35px;
+    text-align: center;
+    filter: drop-shadow(4px 4px 4px black);
+}
+
+.back .First-name input{
+    padding: 15px 15px;
+    width: 155px;
+    height: 15px;
+    margin-top: 15px;
+    border-radius: 20px;
+    position: absolute;
+    /* text-align: right; */
+}
+
+.last-name input{
+    width: 155px;
+    height: 15px;
+    outline: none;
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 15px 15px;
+    margin-left: 175px;
+    margin-top: 15px;
+    /* text-align: right; */
+}
+
+.email input{
+    width: 325px;
+    height: 15px;
+    outline: none;
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 15px 15px;
+    /* margin-left: 10px; */
+    margin-top: 15px;
+    /* text-align: right; */
+}
+
+.password input{
+    width: 325px;
+    height: 15px;
+    outline: none;
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 15px 15px;
+    /* margin-left: 10px; */
+    margin-top: 15px;
+    /* text-align: right; */
+}
+
+.back h3{
+    text-align: right;
+    margin: 10px;
+}
+
+.back .radio input{
+    margin-left: 85px;
+    
+}
+
+.day select{
+    position: absolute;
+    width: 75px;
+    margin-left: 245px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.month select{
+    position: absolute;
+    width: 75px;
+    margin-left: 123px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.year select{
+    position: absolute;
+    width: 75px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.ذكر{
+    position: absolute;
+    width: 90px;
+    margin-left: 245px;
+    text-align: center;
+    border: solid;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
+.ذكر label{
+    color: black;
+    /* font-size: 20px; */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.انثى{
+    position: absolute;
+    width: 100px;
+    margin-left: 115px;
+    text-align: center;
+    border: solid;
+    background-color: #ffffff;
+    border-radius: 20px;
+    
+}
+
+.انثى label{
+   color: black;
+    /* font-size: 20px; */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.مخصص{
+    position: absolute;
+    width: 85px;
+    text-align: center;
+    border: solid;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.مخصص label{
+    color: black;
+    /* font-size: 20px; */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.button button {
+    background: none;
+    background-color: #00a400;
+    border: none;
+    border-radius: 6px;
+    box-shadow: none;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 600;
+    height: 36px;
+    overflow: hidden;
+    padding: 0 32px;
+    text-shadow: none;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+
+ul{
+    list-style: none;
+}
+
+ul li::before{
+    content: "";
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    left: -20px;
+    top: -50px;
+    margin-top: -10px;
+    border-width: 10px;
+    border-style: solid;
+    /* border-color: transparent turquoise transparent transparent; */
+}
+
+.back .btn{
+    margin-left: 100px;
+    margin-top: 25px;
+    width: 35%;
+    height: 25px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 15px;
+    color: #333;
+    font-weight: 600;
+}
